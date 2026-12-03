@@ -211,3 +211,13 @@ Source: Personal memory, written for The Lost Library
 
 **Known limitation:** the stemmer only handles a plain "s" plural ("scraps" → "scrap").
 Words like "played" and "playing" are still different words.
+
+---
+
+## Automated tests
+
+Run `python3 tests.py` from the project folder. Seventeen checks run in under a second:
+text cleaning and plurals; the empty, symbols-only, damaged, non-.txt and duplicate files
+being reported; a missing archive folder not crashing; the most relevant record ranking
+first; the exact-phrase bonus; results in score order; previews present; empty, symbols-only
+and unknown queries; sorting by filename; and the collection filter.
