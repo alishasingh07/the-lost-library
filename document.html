@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading room · THE LOST LIBRARY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="index.html">THE LOST LIBRARY</a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="index.html#collections">Collections</a>
+        <a href="search.html">Explore</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <p class="status" id="archiveStatus"><span class="status-dot"></span><span class="status-text">Contacting the archive…</span></p>
+    </div>
+  </header>
+
+  <div class="closed-notice" id="closedNotice" hidden></div>
+
+  <main class="reading-room">
+    <nav class="record-nav" aria-label="Record navigation">
+      <a class="ghost-btn" id="backLink" href="search.html">← Return to results</a>
+      <div class="prev-next">
+        <a class="ghost-btn" id="prevLink" hidden>← Previous record</a>
+        <span class="mono" id="positionText"></span>
+        <a class="ghost-btn" id="nextLink" hidden>Next record →</a>
+      </div>
+    </nav>
+
+    <article class="record" id="record">
+      <div class="state">
+        <div class="drawer-bar"><span></span></div>
+        <p class="mono">Retrieving the record from the stacks…</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-mark">THE LOST LIBRARY</p>
+      <p class="mono" id="footerMeta">Archive metadata unavailable</p>
+      <p class="mono">Search engine: inverted index · TF-IDF · Python http.server</p>
+      <div class="badges" aria-label="Site badges">
+        <span class="badge">PYTHON<b>POWERED</b></span>
+        <span class="badge">NO FLASH<b>NEEDED</b></span>
+        <span class="badge">BEST VIEWED<b>ANY SCREEN</b></span>
+        <span class="hit-counter mono" title="Searches answered since the server started">Searches served <span id="hitCounter">000000</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/document.js"></script>
+</body>
+</html>

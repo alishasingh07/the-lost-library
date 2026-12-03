@@ -1,0 +1,11 @@
+Title: Hickory, Dickory, Dock
+Author: Traditional nursery rhyme
+Date: 1916 (edition year printed in this copy)
+Description: A nursery rhyme from The Real Mother Goose. Printed in this book under the heading "The Mouse and the Clock".
+Source: Project Gutenberg eBook #10607, "The Real Mother Goose", illustrated by Blanche Fisher Wright (public domain), https://www.gutenberg.org/ebooks/10607
+---
+Hickory, dickory, dock!
+The mouse ran up the clock;
+  The clock struck one,
+  And down he run,
+Hickory, dickory, dock!

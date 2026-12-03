@@ -1,0 +1,26 @@
+Title: I Wandered Lonely as a Cloud (Daffodils)
+Author: William Wordsworth
+Date: 1807
+Description: Wordsworth's daffodils poem as first printed in 1807. Later editions changed some words and added a stanza ("Continuous as the stars that shine").
+Source: Project Gutenberg eBook #8824, "Poems in Two Volumes, Volume 2" (public domain), https://www.gutenberg.org/ebooks/8824
+---
+I wandered lonely as a Cloud
+That floats on high o'er Vales and Hills,
+When all at once I saw a crowd
+A host of dancing Daffodills;
+Along the Lake, beneath the trees,
+Ten thousand dancing in the breeze.
+
+The waves beside them danced, but they
+Outdid the sparkling waves in glee:--
+A Poet could not but be gay
+In such a laughing company:
+I gaz'd--and gaz'd--but little thought
+What wealth the shew to me had brought:
+
+For oft when on my couch I lie
+In vacant or in pensive mood,
+They flash upon that inward eye
+Which is the bliss of solitude,
+And then my heart with pleasure fills,
+And dances with the Daffodils.
